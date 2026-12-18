@@ -1,7 +1,7 @@
 # Peringatan Dini 4 Langkah Kebakaran Gambut (NIM akhir 321)
 
 - **Nama:** Lathif
-- **NIM akhir:** 321 (Digit terakhir 1 -> Konsep: **Peringatan Dini 4 Langkah**, sasaran: Pengelola / BPBD)
+- **NIM:** H243600321Konsep: **Peringatan Dini 4 Langkah**, sasaran: Pengelola / BPBD)
 - **Mata Kuliah:** Sistem Informasi Kehutanan (TRPL, Politeknik Pertanian Negeri Samarinda)
 
 ## Fitur Utama
@@ -16,6 +16,11 @@
 1. Simpan sejajar di root folder: `index.html`, `style.css`, `app.js`, `README.md`, dan file CSV (`sabangau_sample_3.csv` atau `sabangau_sample.csv`).
 2. Jalankan server lokal (misalnya `python -m http.server 5500` atau Live Server), lalu buka `http://127.0.0.1:5500/index.html`.
 3. Push ke repositori GitHub publik dan import ke Vercel Hobby.
+
+## Tangkapan Layar
+![Grafik Deret Waktu & Imputasi (W1 & W2)](screenshots/bagian1.png)
+![valuasi Akurasi Imputasi ~10% Titik Tersembunyi (W3), Proyeksi Muka Air Tanah h=4 (W4) & Aturan Klasifikasi Risiko & Tindakan (W5)](screenshots/bagian2.png)
+![Tabel Data Pengamatan (W1) & Metodologi dan Keterbatasan (W6)](screenshots/bagian3.png)
 
 ## Ringkasan Evaluasi, Aturan Risiko & Keterbatasan
 - **Metode imputasi terbaik:** Ditentukan otomatis di tabel evaluasi aplikasi berdasarkan perbandingan RMSE/MAPE ~10% titik tersembunyi (isi dengan angka hasil uji terakhir di browser/tangkapan layar sebelum kumpul).
