@@ -1,7 +1,7 @@
 # Peringatan Dini 4 Langkah Kebakaran Gambut (NIM akhir 321)
 
 - **Nama:** Lathif
-- **NIM:** H243600321Konsep: **Peringatan Dini 4 Langkah**, sasaran: Pengelola / BPBD)
+- **NIM:** (H243600321Konsep: **Peringatan Dini 4 Langkah**, sasaran: Pengelola / BPBD)
 - **Mata Kuliah:** Sistem Informasi Kehutanan (TRPL, Politeknik Pertanian Negeri Samarinda)
 
 ## Fitur Utama
